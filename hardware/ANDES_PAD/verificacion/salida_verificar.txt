@@ -1,0 +1,71 @@
+== kicad-cli: /usr/bin/kicad-cli
+== Proyecto: /work/PCB_CLI_LLM/ANDES_PAD/ANDES_PAD
+
+[1/5] ERC ANDES_PAD.kicad_sch
+  errores: 0
+  avisos: 0
+
+[2/5] DRC ANDES_PAD.kicad_pcb (rellena zonas y guarda el PCB)
+  errores DRC: 0
+  avisos DRC: 8
+    - [lib_footprint_mismatch] Footprint 'SW_Cherry_MX_1.00u_PCB' does not match copy in library 'Button_Switch_Keyboard' @(101.2, 40.61) mm (Footprint SW6)
+    - [lib_footprint_mismatch] Footprint 'SW_Cherry_MX_1.00u_PCB' does not match copy in library 'Button_Switch_Keyboard' @(101.2, 16.61) mm (Footprint SW7)
+    - [lib_footprint_mismatch] Footprint 'SW_Tactile_SPST_Angled_PTS645Vx83-2LFS' does not match copy in library 'Button_Switch_THT' @(113.75, 2.6) mm (Footprint SW12)
+    - [lib_footprint_mismatch] Footprint 'SW_Cherry_MX_1.00u_PCB' does not match copy in library 'Button_Switch_Keyboard' @(89.2, 28.61) mm (Footprint SW8)
+    - [lib_footprint_mismatch] Footprint 'SW_Tactile_SPST_Angled_PTS645Vx83-2LFS' does not match copy in library 'Button_Switch_THT' @(11.75, 2.6) mm (Footprint SW11)
+    - [lib_footprint_mismatch] Footprint 'SW_Cherry_MX_1.00u_PCB' does not match copy in library 'Button_Switch_Keyboard' @(113.2, 28.61) mm (Footprint SW5)
+    - [lib_footprint_mismatch] Footprint 'PinSocket_1x09_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm' @(72.62, 4.0) mm (Footprint J1)
+    - [lib_footprint_mismatch] Footprint 'PinSocket_1x09_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm' @(57.38, 4.0) mm (Footprint J2)
+  sin conectar: 0
+  paridad esquematico-PCB: 0
+
+[3/5] Minimos DFM en ANDES_PAD.kicad_pro
+  min_clearance                = 0.2     ref. JLCPCB >= 0.2  OK
+  min_track_width              = 0.2     ref. JLCPCB >= 0.2  OK
+  min_via_diameter             = 0.6     ref. JLCPCB >= 0.6  OK
+  min_via_annular_width        = 0.15    ref. JLCPCB >= 0.15  OK
+  min_through_hole_diameter    = 0.3     ref. JLCPCB >= 0.3  OK
+  min_copper_edge_clearance    = 0.3     ref. JLCPCB >= 0.3  OK
+  min_hole_to_hole             = 0.25    ref. JLCPCB >= 0.25  OK
+  net class 'Default': clearance=0.2 track=0.4 via=0.6/0.3
+
+[4/5] Estadisticas
+  - Project: ANDES_PAD
+  - Board name: ANDES_PAD
+  - Width: 130.0000 mm
+  - Height: 64.0000 mm
+  - Front copper area: 460.864 mm²
+  - Back copper area: 8040.52 mm²
+  - Min track clearance: 0.6000 mm
+  - Min track width: 0.4000 mm
+  - Min drill diameter: 0.9900 mm
+  - Front footprint area: 1412.438 mm²
+  - Back footprint area: 445.811 mm²
+  - Front component density: 17.04 %
+  - Back component density: 5.38 %
+  Pads
+  Vias
+  - Through vias: 0
+  - Blind vias: 0
+  - Buried vias: 0
+  - Micro vias: 0
+  |              | Front Side | Back Side | Total |
+  Drill holes
+  | Count | Shape |    X Size |    Y Size | Plated | Via/Pad | Start Layer | Stop Layer |
+  |    24 | Round | 1.1000 mm | 1.1000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+  |    18 | Round | 1.0000 mm | 1.0000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+  |    12 | Round | 1.5000 mm | 1.5000 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+  |     8 | Round | 1.7000 mm | 1.7000 mm |   NPTH |     Pad |        F.Cu |       B.Cu |
+  |     4 | Round | 4.0000 mm | 4.0000 mm |   NPTH |     Pad |        F.Cu |       B.Cu |
+  |     4 | Round | 2.2000 mm | 2.2000 mm |   NPTH |     Pad |        F.Cu |       B.Cu |
+  |     4 | Round | 0.9900 mm | 0.9900 mm |    PTH |     Pad |        F.Cu |       B.Cu |
+
+[5/5] Imagenes en verificacion/
+  OK  esquematico.svg
+  OK  F_Cu.svg
+  OK  B_Cu.svg
+  OK  3d_top.png
+  OK  3d_bottom.png
+
+======================================================================
+RESULTADO: SIN ERRORES (revisa igualmente los avisos y las imagenes)

@@ -1,0 +1,10 @@
+(sym_lib_table
+	(version 7)
+	(lib
+		(name "ANDES_PAD")
+		(type "KiCad")
+		(uri "${KIPRJMOD}/ANDES_PAD.kicad_sym")
+		(options "")
+		(descr "Simbolos propios del ANDES PAD (filas del ESP32-S3 SuperMini)")
+	)
+)

@@ -1,0 +1,1537 @@
+(export
+	(version "E")
+	(design
+		(source "/work/PCB_CLI_LLM/ANDES_PAD/ANDES_PAD/ANDES_PAD.kicad_sch")
+		(date "2026-10-23T09:45:56")
+		(tool "Eeschema 10.0.6+dfsg-1")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "ANDES PAD - mando de 12 botones (ESP32-S3)")
+				(company "IND 474 UAI - Grupo 2")
+				(rev "1.4")
+				(date "2026-10-23")
+				(source "ANDES_PAD.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "H1")
+			(value "M2")
+			(footprint "MountingHole:MountingHole_2.2mm_M2")
+			(description "Agujero M2 NPTH 2.2 mm, concentrico con el arco de la esquina")
+			(fields
+				(field
+					(name "Footprint") "MountingHole:MountingHole_2.2mm_M2")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Agujero M2 NPTH 2.2 mm, concentrico con el arco de la esquina")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "ANDES_PAD")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ANDES_PAD.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e0fe53c6-8df5-56e9-8cd1-b7694eafc0f9")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H2")
+			(value "M2")
+			(footprint "MountingHole:MountingHole_2.2mm_M2")
+			(description "Agujero M2 NPTH 2.2 mm, concentrico con el arco de la esquina")
+			(fields
+				(field
+					(name "Footprint") "MountingHole:MountingHole_2.2mm_M2")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Agujero M2 NPTH 2.2 mm, concentrico con el arco de la esquina")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "ANDES_PAD")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ANDES_PAD.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d8e60587-974d-5313-b6a6-c079ab70e0e0")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H3")
+			(value "M2")
+			(footprint "MountingHole:MountingHole_2.2mm_M2")
+			(description "Agujero M2 NPTH 2.2 mm, concentrico con el arco de la esquina")
+			(fields
+				(field
+					(name "Footprint") "MountingHole:MountingHole_2.2mm_M2")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Agujero M2 NPTH 2.2 mm, concentrico con el arco de la esquina")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "ANDES_PAD")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ANDES_PAD.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4a598f17-ddb1-5573-85c1-0437c35065fa")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H4")
+			(value "M2")
+			(footprint "MountingHole:MountingHole_2.2mm_M2")
+			(description "Agujero M2 NPTH 2.2 mm, concentrico con el arco de la esquina")
+			(fields
+				(field
+					(name "Footprint") "MountingHole:MountingHole_2.2mm_M2")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Agujero M2 NPTH 2.2 mm, concentrico con el arco de la esquina")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "ANDES_PAD")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ANDES_PAD.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ca78d739-aab1-54c7-a7fe-5a8d9e602ae8")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "PinSocket_1x09_P2.54mm")
+			(footprint "Connector_PinSocket_2.54mm:PinSocket_1x09_P2.54mm_Vertical")
+			(description "ESP32-S3 SuperMini, fila TX...GPIO7 (9 pines, paso 2.54). Pines passive: el modulo se enchufa en un socket hembra 1x9 (J1)")
+			(fields
+				(field
+					(name "Footprint") "Connector_PinSocket_2.54mm:PinSocket_1x09_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "ESP32-S3 SuperMini, fila TX...GPIO7 (9 pines, paso 2.54). Pines passive: el modulo se enchufa en un socket hembra 1x9 (J1)")
+			)
+			(libsource
+				(lib "ANDES_PAD")
+				(part "SuperMini_Fila_TX")
+				(description "ESP32-S3 SuperMini, fila TX...GPIO7 (9 pines, paso 2.54). Pines passive: el modulo se enchufa en un socket hembra 1x9")
+			)
+			(property
+				(name "Sheetname")
+				(value "ANDES_PAD")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ANDES_PAD.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "86fd098a-7b06-5398-9e53-7ce949519c42")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "PinSocket_1x09_P2.54mm")
+			(footprint "Connector_PinSocket_2.54mm:PinSocket_1x09_P2.54mm_Vertical")
+			(description "ESP32-S3 SuperMini, fila 5V...GPIO8 (9 pines, paso 2.54). Pines passive: el modulo se enchufa en un socket hembra 1x9 (J2)")
+			(fields
+				(field
+					(name "Footprint") "Connector_PinSocket_2.54mm:PinSocket_1x09_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "ESP32-S3 SuperMini, fila 5V...GPIO8 (9 pines, paso 2.54). Pines passive: el modulo se enchufa en un socket hembra 1x9 (J2)")
+			)
+			(libsource
+				(lib "ANDES_PAD")
+				(part "SuperMini_Fila_5V")
+				(description "ESP32-S3 SuperMini, fila 5V...GPIO8 (9 pines, paso 2.54). Pines passive: el modulo se enchufa en un socket hembra 1x9")
+			)
+			(property
+				(name "Sheetname")
+				(value "ANDES_PAD")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ANDES_PAD.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "81d9fb76-4c50-590f-9a9a-ee51d484b5d1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW1")
+			(value "TACT-6x6-THT")
+			(footprint "Button_Switch_THT:SW_PUSH_6mm")
+			(description "Boton UP (cruceta) -> J2.5 (GPIO12); pin 1 senal, pin 2 GND")
+			(fields
+				(field
+					(name "Footprint") "Button_Switch_THT:SW_PUSH_6mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Boton UP (cruceta) -> J2.5 (GPIO12); pin 1 senal, pin 2 GND")
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "Sheetname")
+				(value "ANDES_PAD")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ANDES_PAD.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cad10ca1-a888-5876-bc28-93436c85dc1f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW2")
+			(value "TACT-6x6-THT")
+			(footprint "Button_Switch_THT:SW_PUSH_6mm")
+			(description "Boton DOWN (cruceta) -> J2.8 (GPIO9); pin 1 senal, pin 2 GND")
+			(fields
+				(field
+					(name "Footprint") "Button_Switch_THT:SW_PUSH_6mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Boton DOWN (cruceta) -> J2.8 (GPIO9); pin 1 senal, pin 2 GND")
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "Sheetname")
+				(value "ANDES_PAD")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ANDES_PAD.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ff930429-194e-5fd6-8721-2bfafb3a40fe")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW3")
+			(value "TACT-6x6-THT")
+			(footprint "Button_Switch_THT:SW_PUSH_6mm")
+			(description "Boton LEFT (cruceta) -> J2.7 (GPIO10); pin 1 senal, pin 2 GND")
+			(fields
+				(field
+					(name "Footprint") "Button_Switch_THT:SW_PUSH_6mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Boton LEFT (cruceta) -> J2.7 (GPIO10); pin 1 senal, pin 2 GND")
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "Sheetname")
+				(value "ANDES_PAD")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ANDES_PAD.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f8760f8f-c153-5b2a-a407-2b446f5362ad")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW4")
+			(value "TACT-6x6-THT")
+			(footprint "Button_Switch_THT:SW_PUSH_6mm")
+			(description "Boton RIGHT (cruceta) -> J2.6 (GPIO11); pin 1 senal, pin 2 GND")
+			(fields
+				(field
+					(name "Footprint") "Button_Switch_THT:SW_PUSH_6mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Boton RIGHT (cruceta) -> J2.6 (GPIO11); pin 1 senal, pin 2 GND")
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "Sheetname")
+				(value "ANDES_PAD")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ANDES_PAD.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "66edc35b-f693-5e10-bc2c-c74713e937ab")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW5")
+			(value "SWITCH-MX")
+			(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB")
+			(description "Boton A (switch mecanico) -> J1.7 (GPIO5); pin 1 senal, pin 2 GND")
+			(fields
+				(field
+					(name "Footprint") "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Boton A (switch mecanico) -> J1.7 (GPIO5); pin 1 senal, pin 2 GND")
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "Sheetname")
+				(value "ANDES_PAD")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ANDES_PAD.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d007c319-8626-5128-ae55-3f7c14709b6f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW6")
+			(value "SWITCH-MX")
+			(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB")
+			(description "Boton B (switch mecanico) -> J1.8 (GPIO6); pin 1 senal, pin 2 GND")
+			(fields
+				(field
+					(name "Footprint") "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Boton B (switch mecanico) -> J1.8 (GPIO6); pin 1 senal, pin 2 GND")
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "Sheetname")
+				(value "ANDES_PAD")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ANDES_PAD.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7036a0ac-356c-5321-ac3e-f639ff60a76d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW7")
+			(value "SWITCH-MX")
+			(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB")
+			(description "Boton X (switch mecanico) -> J1.4 (GPIO2); pin 1 senal, pin 2 GND")
+			(fields
+				(field
+					(name "Footprint") "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Boton X (switch mecanico) -> J1.4 (GPIO2); pin 1 senal, pin 2 GND")
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "Sheetname")
+				(value "ANDES_PAD")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ANDES_PAD.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "92ffbde3-6dbd-50c7-8d37-1a0317fc8a47")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW8")
+			(value "SWITCH-MX")
+			(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB")
+			(description "Boton Y (switch mecanico) -> J1.6 (GPIO4); pin 1 senal, pin 2 GND")
+			(fields
+				(field
+					(name "Footprint") "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Boton Y (switch mecanico) -> J1.6 (GPIO4); pin 1 senal, pin 2 GND")
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "Sheetname")
+				(value "ANDES_PAD")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ANDES_PAD.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7a741a35-6afc-53d3-a5d0-c7fb99d27036")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW9")
+			(value "TACT-6x6-THT")
+			(footprint "Button_Switch_THT:SW_PUSH_6mm")
+			(description "Boton START (pulsador) -> J1.9 (GPIO7); pin 1 senal, pin 2 GND")
+			(fields
+				(field
+					(name "Footprint") "Button_Switch_THT:SW_PUSH_6mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Boton START (pulsador) -> J1.9 (GPIO7); pin 1 senal, pin 2 GND")
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "Sheetname")
+				(value "ANDES_PAD")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ANDES_PAD.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a3581705-c307-5502-88c8-2b4b87bca2b0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW10")
+			(value "TACT-6x6-THT")
+			(footprint "Button_Switch_THT:SW_PUSH_6mm")
+			(description "Boton SELECT (pulsador) -> J2.9 (GPIO8); pin 1 senal, pin 2 GND")
+			(fields
+				(field
+					(name "Footprint") "Button_Switch_THT:SW_PUSH_6mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Boton SELECT (pulsador) -> J2.9 (GPIO8); pin 1 senal, pin 2 GND")
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "Sheetname")
+				(value "ANDES_PAD")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ANDES_PAD.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b621779a-49cb-5464-b9d5-239ae36a5085")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW11")
+			(value "TACT-6x6-ANGULO")
+			(footprint "Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx83-2LFS")
+			(description "Boton L (gatillo en angulo recto) -> J2.4 (GPIO13); pin 1 senal, pin 2 GND")
+			(fields
+				(field
+					(name "Footprint") "Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx83-2LFS")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Boton L (gatillo en angulo recto) -> J2.4 (GPIO13); pin 1 senal, pin 2 GND")
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "Sheetname")
+				(value "ANDES_PAD")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ANDES_PAD.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5cc96eff-845d-5927-9077-b23eff91cbf9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW12")
+			(value "TACT-6x6-ANGULO")
+			(footprint "Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx83-2LFS")
+			(description "Boton R (gatillo en angulo recto) -> J1.3 (GPIO1); pin 1 senal, pin 2 GND")
+			(fields
+				(field
+					(name "Footprint") "Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx83-2LFS")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Boton R (gatillo en angulo recto) -> J1.3 (GPIO1); pin 1 senal, pin 2 GND")
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "Sheetname")
+				(value "ANDES_PAD")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ANDES_PAD.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a471165f-e321-5c91-84ec-8465d9d410ae")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "ANDES_PAD")
+			(part "SuperMini_Fila_5V")
+			(description "ESP32-S3 SuperMini, fila 5V...GPIO8 (9 pines, paso 2.54). Pines passive: el modulo se enchufa en un socket hembra 1x9")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "SuperMini_Fila_5V")
+				(field
+					(name "Footprint") "Connector_PinSocket_2.54mm:PinSocket_1x09_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "ESP32-S3 SuperMini, fila 5V...GPIO8 (9 pines, paso 2.54). Pines passive: el modulo se enchufa en un socket hembra 1x9")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "5V")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "3V3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "GPIO13")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "GPIO12")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "GPIO11")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "GPIO10")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "GPIO9")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "GPIO8")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "ANDES_PAD")
+			(part "SuperMini_Fila_TX")
+			(description "ESP32-S3 SuperMini, fila TX...GPIO7 (9 pines, paso 2.54). Pines passive: el modulo se enchufa en un socket hembra 1x9")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "SuperMini_Fila_TX")
+				(field
+					(name "Footprint") "Connector_PinSocket_2.54mm:PinSocket_1x09_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "ESP32-S3 SuperMini, fila TX...GPIO7 (9 pines, paso 2.54). Pines passive: el modulo se enchufa en un socket hembra 1x9")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "TX/GPIO43")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "RX/GPIO44")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "GPIO1")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "GPIO2")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "GPIO3")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "GPIO4")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "GPIO5")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "GPIO6")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "GPIO7")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Mechanical")
+			(part "MountingHole")
+			(description "Mounting Hole without connection")
+			(footprints
+				(fp "MountingHole*")
+			)
+			(fields
+				(field
+					(name "Reference") "H")
+				(field
+					(name "Value") "MountingHole")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+		)
+		(libpart
+			(lib "Switch")
+			(part "SW_Push")
+			(description "Push button switch, generic, two pins")
+			(fields
+				(field
+					(name "Reference") "SW")
+				(field
+					(name "Value") "SW_Push")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Push button switch, generic, two pins")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "ANDES_PAD")
+			(uri "${KIPRJMOD}/ANDES_PAD.kicad_sym")
+		)
+		(library
+			(logical "Mechanical")
+			(uri "${KICAD10_SYMBOL_DIR}/Mechanical.kicad_sym")
+		)
+		(library
+			(logical "Switch")
+			(uri "${KICAD10_SYMBOL_DIR}/Switch.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "/SIG_A")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "7")
+				(pinfunction "GPIO5_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW5")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "/SIG_B")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "8")
+				(pinfunction "GPIO6_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW6")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "/SIG_DOWN")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "8")
+				(pinfunction "GPIO9_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "/SIG_L")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "GPIO13_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW11")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "/SIG_LEFT")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "7")
+				(pinfunction "GPIO10_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "/SIG_R")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "GPIO1_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW12")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "/SIG_RIGHT")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "6")
+				(pinfunction "GPIO11_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "/SIG_SELECT")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "9")
+				(pinfunction "GPIO8_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW10")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "/SIG_START")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "9")
+				(pinfunction "GPIO7_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW9")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "/SIG_UP")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "5")
+				(pinfunction "GPIO12_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "/SIG_X")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "GPIO2_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW7")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "/SIG_Y")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "6")
+				(pinfunction "GPIO4_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW8")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW10")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW11")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW12")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW3")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW4")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW5")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW6")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW7")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW8")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW9")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "unconnected-(J1-GPIO3-Pad5)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "5")
+				(pinfunction "GPIO3_5")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "15")
+			(name "unconnected-(J1-RX{slash}GPIO44-Pad2)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "RX/GPIO44_2")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "16")
+			(name "unconnected-(J1-TX{slash}GPIO43-Pad1)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "TX/GPIO43_1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "17")
+			(name "unconnected-(J2-3V3-Pad3)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "3V3_3")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "18")
+			(name "unconnected-(J2-5V-Pad1)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "5V_1")
+				(pintype "passive+no_connect")
+			)
+		)
+	)
+)
