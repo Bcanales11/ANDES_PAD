@@ -11,6 +11,15 @@ Todo lo que se cambió al armar y poner en marcha la placa. La PCB fabricada es 
 | 5 | 01-12-2026 | Del módulo nuevo se soldaron **solo 13 de 18 pines** (GND + 12 GPIO). Sin 5V, 3V3, TX, RX ni GPIO3 | No tienen conexión en la PCB; menos riesgo de puentes, sobre todo entre 5V, GND y 3V3 | `hardware/bring-up/pines_a_soldar.png` |
 | 6 | 01-12-2026 | **Filtro por voltaje en el firmware** para DOWN (GPIO9) y SELECT (GPIO8) | Con el módulo nuevo quedó una fuga solo entre esos dos: apretando DOWN, SELECT quedaba en 1,32 V; apretando SELECT, DOWN quedaba en 2,0 V (zona que la entrada digital no sabe leer). Esos dos se leen con el ADC y cuentan como apretados solo bajo 0,7 V | Log serie: suelto 3174 mV; SELECT apretado = 0 mV con DOWN en 1499 mV. 12 / 12 limpios |
 
+## Carcasa (piezas impresas)
+
+| # | Fecha | Qué cambió | Por qué |
+| :---: | :--- | :--- | :--- |
+| 7 | 09-12-2026 | Botón de acción más alto: de 4 mm a 8,5 mm (Ø12 → Ø13,2 mm), en tres versiones | Quedaba muy bajo y las tapas no calzaban |
+| 8 | 09-12-2026 | Soportes nuevos para Select y Start, más anchos (11,2 × 17,2 mm) | Select y Start quedaban sueltos, bailaban y se caían al poner la carcasa |
+
+Versiones anteriores en `cad/stl/versiones_anteriores/`.
+
 **Cables volantes:** ninguno. **Componentes de la PCB cambiados:** ninguno, aparte de los switches (#1) y el módulo (#4).
 
 Arreglo de fondo pendiente para la fuga de DOWN–SELECT: limpiar entre los pines 8 y 9 del socket J2 con alcohol

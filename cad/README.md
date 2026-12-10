@@ -22,16 +22,14 @@ Material: PLA, impresión FDM. Tornillos: 4, reutilizados de un control de PS4.
 
 ## Versiones anteriores (`stl/versiones_anteriores/`)
 
-Los botones cambiaron entre el 3 y el 9 de diciembre. Sirven como evidencia de iteración:
+Los botones cambiaron entre el 3 y el 9 de diciembre, después de probar el armado:
 
-| Archivo | Cambio |
-| :--- | :--- |
-| `2026-12-03_boton_accion_a/b.stl` | Primer botón de acción: Ø12 × 4 mm |
-| `2026-12-09a_boton_accion_alto6mm.stl` | Ø13,2 × 6 mm |
-| `2026-12-09b_boton_accion_alto8.5mm.stl` | Ø13,2 × 8,5 mm (la que quedó) |
-| `2026-12-09a/b_boton_select_start.stl` | 10 × 16 mm; luego pasó a 9,2 × 15,2 mm con soporte aparte |
-
-> Completar el motivo de cada cambio (por ejemplo: el botón no llegaba al switch, quedaba suelto, rozaba).
+| Archivo | Versión | Por qué cambió |
+| :--- | :--- | :--- |
+| `2026-12-03_boton_accion_a/b.stl` | Botón de acción Ø12 × 4 mm | Quedaba muy bajo: las tapas no calzaban |
+| `2026-12-09a_boton_accion_alto6mm.stl` | Ø13,2 × 6 mm | Segunda prueba de altura |
+| `2026-12-09b_boton_accion_alto8.5mm.stl` | Ø13,2 × 8,5 mm | Es la que quedó (`boton_accion_x4.stl`) |
+| `2026-12-09a/b_boton_select_start.stl` | Select / Start de 10 × 16 mm, sin soporte | Quedaban sueltos y se caían al poner la carcasa. Se agregaron `soporte_select.stl` y `soporte_start.stl` (11,2 × 17,2 mm), más anchos, para que no bailen |
 
 ## Pendiente
 
