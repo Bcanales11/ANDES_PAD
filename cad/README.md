@@ -17,7 +17,7 @@ botones, cruceta y gatillos como piezas separadas.
 
 Material: PLA, impresión FDM. Tornillos: 4, reutilizados de un control de PS4.
 
-> La identificación de cada pieza se hizo por sus medidas. Paolo debe confirmar que los nombres calzan.
+> Los nombres de las piezas se asignaron por sus medidas a partir de los archivos originales de Paolo.
 > `carcasa_superior.stl` no es un sólido cerrado según trimesh: revisarlo en el programa de impresión si se reimprime.
 
 ## Versiones anteriores (`stl/versiones_anteriores/`)
@@ -33,5 +33,5 @@ Los botones cambiaron entre el 3 y el 9 de diciembre, después de probar el arma
 
 ## Pendiente
 
-- Subir el archivo fuente de Fusion 360 (`.f3d`) o un STEP del conjunto.
+- Archivo fuente de Fusion 360 (`.f3d`) o STEP del conjunto: lo sube Paolo.
 - Probeta de holguras y ficha CMF con muestra de 30 × 30 mm.

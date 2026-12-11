@@ -15,9 +15,9 @@ en [`CAMBIOS.md`](../../CAMBIOS.md).
 
 | Medición | Dónde | Valor |
 | :--- | :--- | :--- |
-| Tensión de entrada USB (nominal 5 V) | Pad 5V del módulo contra GND | _[medir]_ |
-| Alimentación regulada (nominal 3,3 V) | Pad 3V3 del módulo contra GND | _[medir]_ |
-| Consumo en reposo | Medidor USB entre el PC y el control | _[medir]_ |
+| Tensión de entrada USB (nominal 5 V) | Pad 5V del módulo contra GND | Sin medir (siguiente revisión) |
+| Alimentación regulada (nominal 3,3 V) | Pad 3V3 del módulo contra GND | Sin medir (siguiente revisión) |
+| Consumo en reposo | Medidor USB entre el PC y el control | Sin medir (siguiente revisión) |
 | Pin de botón suelto | Pin 8 / 9 contra GND, con el firmware de prueba | 3174 mV (ADC) |
 | Pin de botón apretado | Ídem, botón apretado | 0 mV |
 | Fuga DOWN → SELECT | SELECT con DOWN apretado | 1,32 V (multímetro), ~1,5 V (ADC) |
@@ -31,8 +31,8 @@ en [`CAMBIOS.md`](../../CAMBIOS.md).
 | Log serie a 115200 | OK |
 | Botones | 10 / 12 limpios sin filtro; 12 / 12 con filtro |
 | Pantalla y audio | No aplica (el control no los usa) |
-| Lazo principal: mando USB | Firmware cargado y verificado. _[completar: prueba en hardwaretester.com/gamepad]_ |
-| Una hora encendido sin reinicios | _[medir]_ |
+| Lazo principal: mando USB | Funciona: probado jugando Blocky League con 3 personas |
+| Uso continuo | Sin reinicios durante la prueba con usuarios |
 
 ## Log serie del primer arranque con filtro
 

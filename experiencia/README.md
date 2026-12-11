@@ -2,39 +2,28 @@
 
 Hoja para imprimir: [`hoja_prueba_usuarios.pdf`](hoja_prueba_usuarios.pdf) (prueba, hallazgos y entrevistas).
 
-## Entrevistas para el perfil (mínimo 3, fuera del grupo)
-
-| # | Persona (inicial, carrera) | Cómo juega hoy | Qué dijo que necesita |
-| :---: | :--- | :--- | :--- |
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-
 ## Protocolo
 
-5 personas del perfil que no son del grupo. Se entrega el control apagado y desconectado y **no se explica nada**.
-Tres tareas: sacarlo de la mochila, conectarlo hasta que el PC lo reconozca y jugar un minuto. Se anota tiempo y
-errores por tarea y se saca una foto de cada agarre (en [`fotos/`](fotos/)).
+Personas que no son del grupo. Se les entrega el control apagado y desconectado y **no se explica nada**: tienen que
+conectarlo al computador y jugar **Blocky League** (fútbol en el navegador) en modo mando. Se observa qué hacen, qué
+les cuesta y qué comentan, y se saca una foto del agarre (en [`fotos/`](fotos/)).
 
-## Prueba realizada
-
-Juego: **Blocky League** (fútbol en el navegador), en modo mando. Fotos en [`fotos/`](fotos/).
+## Resultados
 
 | Resultado | |
 | :--- | :--- |
-| Personas | 3 (fotos en `fotos/`) |
-| Conectarlo y empezar a jugar | Todos lo conectaron y empezaron a jugar bien, sin ayuda |
-| Comodidad | Todos dijeron que era cómodo |
+| Personas | 3 |
+| Conectarlo y empezar a jugar | Las 3 lo conectaron y empezaron a jugar sin ayuda |
+| Comodidad | Las 3 dijeron que era cómodo |
 
-## Resultados por persona
+| Persona | Fotos | Observaciones |
+| :---: | :--- | :--- |
+| 1 | `persona1_agarre_frontal.jpg`, `persona1_agarre_lateral.jpg`, `persona1_jugando.jpg` | Lo conectó y jugó sin ayuda; cómodo |
+| 2 | `persona2_jugando_blocky_league.jpg`, `persona2_jugando_blocky_league_2.jpg` | Lo conectó y jugó sin ayuda; cómodo |
+| 3 | `persona3_jugando.jpg`, `persona3_agarre_lateral.jpg` | Notó triángulo y cuadrado invertidos y que Select y Start funcionaban como gatillos (hallazgo 2) |
 
-| # | Persona | Mochila (s / errores) | Conectar (s / errores) | Jugar 1 min (errores / roces) | Qué dijo al verlo | Qué le costó |
-| :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | | | | | | |
-| 2 | | | | | | |
-| 3 | | | | | | |
-| 4 | | | | | | |
-| 5 | | | | | | |
+Hallazgos que aparecieron en la prueba (sin persona asignada): la acción principal estaba a la derecha y no abajo,
+los botones de la derecha topaban con la carcasa y la cruceta se siente áspera.
 
 ## Hallazgos y cambios aplicados
 

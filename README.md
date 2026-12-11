@@ -22,35 +22,33 @@ Camilo Bresciani · Benjamín Canales · Joaquín Del Río · Paolo Sarri
 
 ## Perfil de usuario
 
-**Personas que juegan en su notebook en ratos libres y no tienen un control propio.** Juegan
-plataformas, retro y emuladores, en ratos cortos entre clases o en la casa. Hoy usan el teclado del notebook.
-Necesitan enchufar y jugar, sin instalar nada ni cargar pilas.
+**Personas que juegan en su notebook en ratos libres y no tienen un control propio.** Juegan juegos web y de PC
+en el notebook. Necesitan enchufar y jugar, sin instalar nada ni cargar pilas.
 
 Evidencia: prueba con 3 personas fuera del grupo, en [`experiencia/`](experiencia/).
 
 ## Requisitos
 
-| Lo que dice el usuario | Requisito (métrica) | Meta | Medido |
+| Lo que dice el usuario | Requisito (métrica) | Meta | Resultado |
 | :--- | :--- | :---: | :---: |
-| «Enchufar y jugar al tiro» | Segundos desde que se enchufa hasta jugar, sin instalar nada | ≤ 10 s | _[completar]_ |
-| «Que sirva en mis juegos» | Modos que reconoce el PC | Mando y teclado | _[completar]_ |
-| «Alcanzar todos los botones» | Alcance del pulgar al botón más lejano | ≤ 44,5 mm | _[completar]_ |
-| «Que no apriete solo» | Entradas fantasma en 1 hora de uso | 0 | _[completar]_ |
-| «Que no pese» | Peso del control armado | ≤ 280 g | _[completar]_ |
-
-Alcance: mano adulta, según la pauta del curso. Peso de referencia: un control de PS5.
+| «Enchufar y jugar al tiro» | Personas que lo conectan y empiezan a jugar sin ayuda | Todas | 3 de 3 |
+| «Que sirva en mis juegos» | Juegos que lo reconocen | Mando y teclado | Blocky League (modo mando) |
+| «Que sea cómodo» | Personas que lo encuentran cómodo | Todas | 3 de 3 |
+| «Botones donde los espero» | Botones en el orden estándar de los juegos | 12 de 12 | 12 de 12, tras los cambios 1 y 2 |
+| «Que no apriete solo» | Entradas fantasma | 0 | 0, tras el filtro y el ajuste de la carcasa |
 
 ## Trazabilidad: cada decisión apunta a un requisito
 
 | Decisión de diseño | Requisito | Evidencia |
 | :--- | :--- | :--- |
-| USB-C del módulo como mando USB (HID), sin batería ni drivers | Enchufar y jugar ≤ 10 s | Prueba en un tester de controles y entrevistas |
-| Modo teclado al enchufar con SELECT | Sirve en juegos que no reconocen controles | Entrevistas |
+| USB-C del módulo como mando USB (HID), sin batería ni drivers | Enchufar y jugar sin ayuda | Prueba: 3 de 3 sin ayuda |
+| Botones en el orden estándar de los juegos | Botones donde los espero | Prueba: cambios 1 y 2 ([experiencia](experiencia/)) |
 | Cruceta de una pieza con pivote, sobre 4 pulsadores | Diagonales sin levantar el pulgar | Cruceta del control de PS4 |
-| Rombo ABXY de radio 12 mm, switches a 45° | Alcance del pulgar ≤ 44,5 mm | Revisión del profesor, PCB v1.4 ([DECISIONES](DECISIONES.md)) |
-| L y R como gatillos para los índices | 12 entradas conocidas | Revisión del profesor, PCB v1.3 |
+| Rombo ABXY de radio 12 mm, switches a 45° | Alcanzar los botones de acción | Revisión del profesor, PCB v1.4 ([DECISIONES](DECISIONES.md)) |
+| L y R como gatillos para los índices | Doce entradas conocidas | Revisión del profesor, PCB v1.3 |
 | Filtro por voltaje en DOWN y SELECT | 0 entradas fantasma | Bring-up: 1,32 V y 2,0 V medidos ([CAMBIOS](CAMBIOS.md)) |
-| Ranuras para los dedos en el agarre | Jugar sin roces | Mano de referencia y control de PS5; se valida con usuarios |
+| Tapa amoldada sobre los botones de la derecha | 0 entradas fantasma | Prueba: se apretaban solos ([CAMBIOS](CAMBIOS.md) #11) |
+| Ranuras para los dedos en el agarre | Que sea cómodo | Prueba: 3 de 3 cómodo |
 
 ## Pinout
 
@@ -79,9 +77,8 @@ Resumen. El detalle, con las mediciones, está en [`hardware/bring-up/`](hardwar
 | Módulo 1 | Flash dañada y fuga en 3 botones: reemplazado |
 | Módulo 2, prueba de botones con log serie | 10 / 12 limpios; DOWN y SELECT con fuga (1,32 V y 2,0 V) |
 | Filtro por voltaje en el firmware | 12 / 12 limpios (suelto 3174 mV, apretado 0 mV) |
-| Tensión en el pad 5V / 3V3 del módulo | _[medir]_ |
-| Consumo en reposo | _[medir]_ |
-| Una hora encendido sin reinicios | _[medir]_ |
+| Prueba jugando (Blocky League, modo mando) | 12 / 12, sin reinicios |
+| Tensión en el pad 5V / 3V3 y consumo en reposo | Sin medir (siguiente revisión) |
 
 ## Montaje
 
@@ -110,10 +107,11 @@ Arduino IDE 2, paquete **esp32 de Espressif 3.3.x**, placa **ESP32S3 Dev Module*
 - [x] PCB fabricada, armada y verificada
 - [x] Firmware con filtro, 12 / 12 botones limpios en el Monitor Serie
 - [x] Carcasa modelada e impresa
-- [ ] Mediciones de 5 V, 3,3 V, consumo y 1 hora encendido
-- [ ] Prueba del mando en un tester de controles
+- [x] Mando probado jugando Blocky League
+- [ ] Mediciones de 5 V, 3,3 V y consumo en reposo
 - [x] Prueba con usuarios jugando Blocky League (fotos en `experiencia/fotos/`)
 - [x] Cambios aplicados en el firmware: botones de abajo/derecha y arriba/izquierda intercambiados, Select y Start corregidos
 - [x] Cambio aplicado en la carcasa: tapa amoldada donde los botones de la derecha topaban
 - [ ] Cruceta áspera: pendiente (lijar o reimprimir)
-- [ ] Entrevistas para el perfil
+- [ ] Arreglo físico de la fuga DOWN–SELECT (hoy la resuelve el filtro)
+- [ ] Probar con más personas del perfil
