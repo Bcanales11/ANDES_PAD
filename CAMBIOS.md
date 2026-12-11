@@ -25,6 +25,7 @@ Versiones anteriores en `cad/stl/versiones_anteriores/`.
 | # | Fecha | Qué cambió | Por qué |
 | :---: | :--- | :--- | :--- |
 | 9 | 11-12-2026 | Firmware: en modo mando se intercambiaron el botón de abajo (B) y el de la derecha (A) | Los usuarios buscaban la acción principal del juego en el botón de abajo (la X de PlayStation), pero estaba en el de la derecha (el círculo) |
+| 10 | 11-12-2026 | Firmware: se intercambiaron el botón de arriba (X) y el de la izquierda (Y), y SELECT / START pasaron a los botones 9 y 10 | Con la persona 3: triángulo y cuadrado estaban invertidos, y Select y Start funcionaban como gatillos en los juegos |
 
 **Cables volantes:** ninguno. **Componentes de la PCB cambiados:** ninguno, aparte de los switches (#1) y el módulo (#4).
 

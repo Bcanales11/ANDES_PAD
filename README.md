@@ -113,6 +113,6 @@ Arduino IDE 2, paquete **esp32 de Espressif 3.3.x**, placa **ESP32S3 Dev Module*
 - [ ] Mediciones de 5 V, 3,3 V, consumo y 1 hora encendido
 - [ ] Prueba del mando en un tester de controles
 - [x] Prueba con usuarios jugando Blocky League (fotos en `experiencia/fotos/`)
-- [x] Cambio aplicado: botón de abajo y de la derecha intercambiados en el firmware
-- [ ] Cruceta áspera: lijar o reimprimir
+- [x] Cambios aplicados en el firmware: botones de abajo/derecha y arriba/izquierda intercambiados, Select y Start corregidos
+- [ ] Cruceta áspera: pendiente (lijar o reimprimir)
 - [ ] Entrevistas para el perfil

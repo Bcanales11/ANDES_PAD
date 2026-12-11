@@ -72,11 +72,14 @@ const char* const NOMBRE[N_BOTONES] = {
 // Número de botón en el modo MANDO (0 = "botón 1" en Windows). -1 = es parte de la cruceta.
 const int8_t BOTON_HID[N_BOTONES] = {
   -1, -1, -1, -1,  // cruceta
-  1, 0, 2, 3,      // A=2, B=1, X=3, Y=4
-                   // B (abajo) y A (derecha) intercambiados despues de la prueba con usuarios (11-12-2026):
-                   // buscaban la accion principal en el boton de abajo (la X de PlayStation) y estaba en el de la derecha.
-  6, 7, 4, 5       // SELECT=7, START=8, L=5, R=6
+  1, 0, 3, 2,      // A (derecha)=2, B (abajo)=1, X (arriba)=4, Y (izquierda)=3
+  8, 9, 4, 5       // SELECT=9, START=10, L=5, R=6
 };
+// Cambios despues de la prueba con usuarios (11-12-2026), en el orden estandar de los juegos
+// (1 abajo, 2 derecha, 3 izquierda, 4 arriba, 5-6 L/R, 9 Select, 10 Start):
+//  - B y A intercambiados: buscaban la accion principal abajo (la X de PlayStation) y estaba a la derecha.
+//  - X e Y intercambiados: triangulo y cuadrado estaban invertidos.
+//  - SELECT y START pasaron de 7-8 a 9-10: en los juegos funcionaban como gatillos.
 
 // Tecla en el modo TECLADO (las mismas que usa RetroArch por defecto).
 const uint8_t TECLA[N_BOTONES] = {
