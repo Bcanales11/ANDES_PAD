@@ -51,4 +51,6 @@ SELECT suelto
 
 ## Fotos
 
-Agregar en esta carpeta: foto macro de las soldaduras y foto de la placa con los puntos de medición marcados.
+![Medición con multímetro](foto_medicion_multimetro.jpg)
+
+Falta: foto macro de las soldaduras.

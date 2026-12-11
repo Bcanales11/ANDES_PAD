@@ -72,7 +72,9 @@ const char* const NOMBRE[N_BOTONES] = {
 // Número de botón en el modo MANDO (0 = "botón 1" en Windows). -1 = es parte de la cruceta.
 const int8_t BOTON_HID[N_BOTONES] = {
   -1, -1, -1, -1,  // cruceta
-  0, 1, 2, 3,      // A=1, B=2, X=3, Y=4
+  1, 0, 2, 3,      // A=2, B=1, X=3, Y=4
+                   // B (abajo) y A (derecha) intercambiados despues de la prueba con usuarios (11-12-2026):
+                   // buscaban la accion principal en el boton de abajo (la X de PlayStation) y estaba en el de la derecha.
   6, 7, 4, 5       // SELECT=7, START=8, L=5, R=6
 };
 

@@ -20,6 +20,12 @@ Todo lo que se cambió al armar y poner en marcha la placa. La PCB fabricada es 
 
 Versiones anteriores en `cad/stl/versiones_anteriores/`.
 
+## Después de la prueba con usuarios
+
+| # | Fecha | Qué cambió | Por qué |
+| :---: | :--- | :--- | :--- |
+| 9 | 11-12-2026 | Firmware: en modo mando se intercambiaron el botón de abajo (B) y el de la derecha (A) | Los usuarios buscaban la acción principal del juego en el botón de abajo (la X de PlayStation), pero estaba en el de la derecha (el círculo) |
+
 **Cables volantes:** ninguno. **Componentes de la PCB cambiados:** ninguno, aparte de los switches (#1) y el módulo (#4).
 
 Arreglo de fondo pendiente para la fuga de DOWN–SELECT: limpiar entre los pines 8 y 9 del socket J2 con alcohol

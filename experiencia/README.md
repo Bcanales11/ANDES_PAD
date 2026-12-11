@@ -16,7 +16,17 @@ Hoja para imprimir: [`hoja_prueba_usuarios.pdf`](hoja_prueba_usuarios.pdf) (prue
 Tres tareas: sacarlo de la mochila, conectarlo hasta que el PC lo reconozca y jugar un minuto. Se anota tiempo y
 errores por tarea y se saca una foto de cada agarre (en [`fotos/`](fotos/)).
 
-## Resultados
+## Prueba realizada
+
+Juego: **Blocky League** (fútbol en el navegador), en modo mando. Fotos en [`fotos/`](fotos/).
+
+| Resultado | |
+| :--- | :--- |
+| Personas | _[completar: cuántas, y quiénes calzan con el perfil]_ |
+| Conectarlo y empezar a jugar | Todos lo conectaron y empezaron a jugar bien, sin ayuda |
+| Comodidad | Todos dijeron que era cómodo |
+
+## Resultados por persona
 
 | # | Persona | Mochila (s / errores) | Conectar (s / errores) | Jugar 1 min (errores / roces) | Qué dijo al verlo | Qué le costó |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -28,8 +38,8 @@ errores por tarea y se saca una foto de cada agarre (en [`fotos/`](fotos/)).
 
 ## Hallazgos y cambios aplicados
 
-| # | Hallazgo (en cuántas personas) | Requisito | Cambio aplicado | Antes | Después |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | | | | `fotos/` | `fotos/` |
-| 2 | | | | | |
-| 3 | | | | | |
+| # | Hallazgo | Requisito | Cambio aplicado | Evidencia |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | En los juegos buscaban la acción principal en el botón de abajo (la X de PlayStation), pero esa función estaba en el de la derecha (el círculo) | Que sirva en mis juegos | **Aplicado:** se intercambiaron esos dos botones en el firmware (`BOTON_HID` en `firmware/andes_pad/andes_pad.ino`) | `CAMBIOS.md` #9 |
+| 2 | La cruceta se sentía áspera, por la impresión | Jugar sin roces | _[completar: lijada / reimpresa / pendiente]_ | _[foto antes y después]_ |
+| 3 | Todos lo conectaron, empezaron a jugar bien y lo encontraron cómodo | Enchufar y jugar ≤ 10 s | Se mantiene el diseño | `fotos/` |

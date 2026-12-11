@@ -38,10 +38,12 @@ a **115200**.
 
 | Modo | Cómo se elige | LED | Cruceta | A / B / X / Y | L / R | SELECT / START |
 | :--- | :--- | :---: | :--- | :--- | :--- | :--- |
-| Mando (por defecto) | Mantener START al enchufar | Verde | Cruceta (hat) y stick izquierdo | Botones 1–4 | 5–6 | 7–8 |
+| Mando (por defecto) | Mantener START al enchufar | Verde | Cruceta (hat) y stick izquierdo | B = 1, A = 2, X = 3, Y = 4 | 5–6 | 7–8 |
 | Teclado | Mantener SELECT al enchufar | Azul | Flechas | X / Z / S / A | Q / W | Shift der. / Enter |
 
 El modo queda guardado al desenchufar.
+
+En modo mando, el botón de abajo (B) es el botón 1: en los juegos equivale a la X de PlayStation o la A de Xbox. Se cambió así después de la prueba con usuarios (ver `experiencia/`).
 
 ## El filtro de DOWN y SELECT
 

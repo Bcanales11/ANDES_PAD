@@ -102,7 +102,7 @@ Arduino IDE 2, paquete **esp32 de Espressif 3.3.x**, placa **ESP32S3 Dev Module*
 
 | Modo | Cómo se elige | LED | Qué ve el PC |
 | :--- | :--- | :---: | :--- |
-| Mando (por defecto) | Mantener START al enchufar | Verde | Control de juegos: 8 botones + cruceta |
+| Mando (por defecto) | Mantener START al enchufar | Verde | Control de juegos: 8 botones + cruceta (abajo = acción principal) |
 | Teclado | Mantener SELECT al enchufar | Azul | Flechas, X Z S A, Q W, Enter, Shift |
 
 ## Estado
@@ -112,5 +112,7 @@ Arduino IDE 2, paquete **esp32 de Espressif 3.3.x**, placa **ESP32S3 Dev Module*
 - [x] Carcasa modelada e impresa
 - [ ] Mediciones de 5 V, 3,3 V, consumo y 1 hora encendido
 - [ ] Prueba del mando en un tester de controles
-- [ ] Entrevistas y prueba con 5 usuarios del perfil
-- [ ] Cambios aplicados después de la prueba con usuarios
+- [x] Prueba con usuarios jugando Blocky League (fotos en `experiencia/fotos/`)
+- [x] Cambio aplicado: botón de abajo y de la derecha intercambiados en el firmware
+- [ ] Cruceta áspera: lijar o reimprimir
+- [ ] Entrevistas para el perfil
