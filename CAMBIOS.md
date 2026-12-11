@@ -33,3 +33,8 @@ Versiones anteriores en `cad/stl/versiones_anteriores/`.
 Arreglo de fondo pendiente para la fuga de DOWN–SELECT: limpiar entre los pines 8 y 9 del socket J2 con alcohol
 isopropílico, o poner resistencias de pull-up de 4,7 kΩ a 3V3. Con eso se podría apagar el filtro
 (`USAR_FILTRO = false` en `firmware/andes_pad/andes_pad.ino`).
+
+
+## 2026-12-11 — Firmware de la demo y mapeo final
+
+Por solicitud de Paolo se publica la fuente exacta cargada: ADC independiente en doce entradas, mediana de tres lecturas, histéresis 350/500 mV (derecha 100/200), antirrebote 15 ms. GPIO y hardware sin cambios. X=B0, Círculo=B1, Cuadrado=B2, Triángulo=B3, Select=B8, Start=B9, L1=B4/LB y R1=B7/RT. Sprint automático y doble RT para adelantar balón según la ayuda de Blocky League. Compilación y hashes de escritura comprobados; pendiente confirmar L1/R1 en el juego. Persiste el límite observado de izquierda transitoria al iniciar abajo+derecha. Se conservan fuente anterior y respaldo de demo10-12; documentación actual en firmware/README.md.

@@ -352,3 +352,8 @@ componentes en la mano:
     fallaba con el módulo anterior). El filtro por voltaje queda solo en DOWN y SELECT (`ANALOGICO`). Arreglo de fondo:
     limpiar entre esas dos patitas. Probado en el hardware con `firmware_prueba_filtro` (01-12-2026): sueltos
     3174 mV; SELECT apretado = 0 mV con DOWN en ~1500 mV y solo se informa SELECT. Filtro OK.
+
+
+## 2026-12-11 — Firmware de la demo y mapeo final
+
+Por solicitud de Paolo se publica la fuente exacta cargada: ADC independiente en doce entradas, mediana de tres lecturas, histéresis 350/500 mV (derecha 100/200), antirrebote 15 ms. GPIO y hardware sin cambios. X=B0, Círculo=B1, Cuadrado=B2, Triángulo=B3, Select=B8, Start=B9, L1=B4/LB y R1=B7/RT. Sprint automático y doble RT para adelantar balón según la ayuda de Blocky League. Compilación y hashes de escritura comprobados; pendiente confirmar L1/R1 en el juego. Persiste el límite observado de izquierda transitoria al iniciar abajo+derecha. Se conservan fuente anterior y respaldo de demo10-12; documentación actual en firmware/README.md.

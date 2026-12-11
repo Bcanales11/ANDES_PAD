@@ -8,6 +8,10 @@ Camilo Bresciani · Benjamín Canales · Joaquín Del Río · Paolo Sarri
 
 ![Placa](hardware/ANDES_PAD/verificacion/3d_top.png)
 
+## Firmware vigente — 11 de diciembre de 2026
+
+Se actualizó el firmware con lectura ADC independiente en los doce botones, histéresis y mapeo corregido: X/Círculo, Cuadrado/Triángulo, Select/Start; L1=LB (skills) y R1=RT (sprint). [Controles, carga y límites de las pruebas](firmware/README.md). Se conservaron la fuente anterior y el respaldo de la demo del 10 de diciembre. Las secciones históricas de bring-up de abajo describen pruebas anteriores al filtro actual.
+
 ## Contenido del repositorio
 
 | Carpeta | Qué hay |

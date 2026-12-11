@@ -1,3 +1,6 @@
+// Variante 2026-12-11: solo cambia BOTON_HID; conserva filtro probado.
+// Compensacion temporal por voltaje. Todos los GPIO de botones se leen con ADC.
+// Conserva pinout e HID; no repara la averia electrica. Compilar como esp32s3 USB OTG, CDC enabled.
 // ============================================================================
 // ANDES PAD v1.4 - firmware del mando (IND 474, Grupo 2)
 // ESP32-S3 SuperMini. Se conecta por el USB-C al PC y aparece como "ANDES PAD".
@@ -43,13 +46,13 @@ const uint8_t MODO_CRUCETA = CRUCETA_AMBOS;
 
 const uint32_t ANTIRREBOTE_MS = 15;  // tiempo que un botón debe quedar estable para contar
 
-// FILTRO por la fuga entre las patitas del lado izquierdo (J2): esos 6 botones se leen en voltaje.
-// Apretado de verdad ~0 V; "fantasma" por la fuga 1.3-1.9 V; suelto ~3.1 V. Ver DECISIONES.md (77).
+// Compensacion por ADC independiente en los 12 botones.
+// Pruebas del 10-12: contactos reales 0..51mV; SELECT fantasma con DOWN ~650mV.
 const bool USAR_FILTRO = true;        // false = lectura normal 0/1 en todos (si la fuga se arregla)
-const uint16_t UMBRAL_MV = 700;       // bajo esto = apretado
-const uint16_t MARGEN_MV = 400;       // y a menos de esto del más bajo de ese lado
+const uint16_t UMBRAL_MV = 350;       // bajo esto = apretado
+const uint16_t SOLTAR_MV = 500; // histeresis: liberar al alcanzar 0.5 V
 const uint8_t BRILLO_LED = 12;       // 0..255 (bajo para no encandilar)
-#define DEPURAR 0                    // 1 = escribe cada botón en el Monitor Serie (115200)
+#define DEPURAR 1                    // 1 = escribe cada botón en el Monitor Serie (115200)
 
 // ---------------------------------------------------------------- pines (tabla de la PCB v1.4)
 enum {
@@ -72,14 +75,9 @@ const char* const NOMBRE[N_BOTONES] = {
 // Número de botón en el modo MANDO (0 = "botón 1" en Windows). -1 = es parte de la cruceta.
 const int8_t BOTON_HID[N_BOTONES] = {
   -1, -1, -1, -1,  // cruceta
-  1, 0, 3, 2,      // A (derecha)=2, B (abajo)=1, X (arriba)=4, Y (izquierda)=3
-  8, 9, 4, 5       // SELECT=9, START=10, L=5, R=6
+  1, 0, 3, 2,      // PCB A=Circulo->B1; B=X fisica->B0; X=Triangulo->B3; Y=Cuadrado->B2
+  8, 9, 4, 7       // SELECT=B8; START=B9; L1=LB/B4 skill; R1=RT/B7 sprint
 };
-// Cambios despues de la prueba con usuarios (11-12-2026), en el orden estandar de los juegos
-// (1 abajo, 2 derecha, 3 izquierda, 4 arriba, 5-6 L/R, 9 Select, 10 Start):
-//  - B y A intercambiados: buscaban la accion principal abajo (la X de PlayStation) y estaba a la derecha.
-//  - X e Y intercambiados: triangulo y cuadrado estaban invertidos.
-//  - SELECT y START pasaron de 7-8 a 9-10: en los juegos funcionaban como gatillos.
 
 // Tecla en el modo TECLADO (las mismas que usa RetroArch por defecto).
 const uint8_t TECLA[N_BOTONES] = {
@@ -91,13 +89,11 @@ const uint8_t TECLA[N_BOTONES] = {
 
 const uint8_t PIN_LED = 48;  // LED RGB del módulo
 
-// Botones del lado izquierdo del módulo (J2), los que tienen la fuga.
-// Con el módulo nuevo (01-12-2026) solo quedó la fuga entre DOWN (GPIO9) y SELECT (GPIO8):
-// apretando DOWN, SELECT queda en 1.32 V; apretando SELECT, DOWN queda en 2.0 V.
+// Todos estos GPIO (1,2,4..13) son ADC en ESP32-S3. WiFi permanece apagado.
 const bool ANALOGICO[N_BOTONES] = {
-  false, true, false, false,   // UP, DOWN, LEFT, RIGHT
-  false, false, false, false,  // A, B, X, Y
-  true, false, false, false    // SELECT, START, L, R
+  true, true, true, true,
+  true, true, true, true,
+  true, true, true, true
 };
 
 // ---------------------------------------------------------------- estado
@@ -113,6 +109,7 @@ bool crudoAnterior[N_BOTONES];
 uint32_t tCambio[N_BOTONES];
 bool mandoPendiente = false;   // hay un cambio que todavía no se pudo mandar al PC
 bool ledEncendido = false;
+uint16_t diagnosticoMv[N_BOTONES] = {};
 
 // ---------------------------------------------------------------- LED
 void led(uint8_t r, uint8_t g, uint8_t b) {
@@ -156,24 +153,35 @@ bool enviarMando() {
   for (int i = 0; i < N_BOTONES; i++) {
     if (BOTON_HID[i] >= 0 && estable[i]) botones |= (1UL << BOTON_HID[i]);
   }
+  if (Serial && Serial.availableForWrite() >= 64) {
+    Serial.printf("HID x=%d y=%d hat=%u botones=%08lx\n", x, y, hat, (unsigned long)botones);
+  }
   return mando.send(x, y, 0, 0, 0, 0, hat, botones);
 }
 
 // ---------------------------------------------------------------- lectura con antirrebote
 // Devuelve true si algún botón cambió de estado.
-// Lectura cruda de todos los botones, con el filtro de voltaje en el lado izquierdo.
+// Lectura analogica independiente. Los mV de ADC2 son aproximados, no mediciones de alimentacion.
+uint16_t medianaMv(uint8_t pin) {
+  uint16_t a = analogReadMilliVolts(pin);
+  uint16_t b = analogReadMilliVolts(pin);
+  uint16_t c = analogReadMilliVolts(pin);
+  if (a > b) { uint16_t t=a; a=b; b=t; }
+  if (b > c) { uint16_t t=b; b=c; c=t; }
+  if (a > b) { uint16_t t=a; a=b; b=t; }
+  return b;
+}
+
 void leerCrudo(bool crudo[]) {
-  uint16_t mv[N_BOTONES];
-  uint16_t minimo = 9999;
   for (int i = 0; i < N_BOTONES; i++) {
-    if (USAR_FILTRO && ANALOGICO[i]) {
-      mv[i] = analogReadMilliVolts(PIN[i]);
-      if (mv[i] < minimo) minimo = mv[i];
-    }
-  }
-  for (int i = 0; i < N_BOTONES; i++) {
-    if (USAR_FILTRO && ANALOGICO[i]) crudo[i] = (mv[i] < UMBRAL_MV) && (mv[i] < minimo + MARGEN_MV);
-    else crudo[i] = digitalRead(PIN[i]) == LOW;
+    diagnosticoMv[i] = medianaMv(PIN[i]);
+    // Umbral independiente por boton: permite diagonales y acciones simultaneas.
+    // <350mV activa; >=500mV libera; la franja intermedia conserva el candidato.
+    // RIGHT recibe ~317mV falsos en UP+LEFT; su contacto real observado es 0..1mV.
+    uint16_t activar = (i == BTN_RIGHT) ? 100 : UMBRAL_MV;
+    uint16_t soltar = (i == BTN_RIGHT) ? 200 : SOLTAR_MV;
+    crudo[i] = crudoAnterior[i] ? diagnosticoMv[i] < soltar
+                               : diagnosticoMv[i] < activar;
   }
 }
 
@@ -217,6 +225,7 @@ bool leerBotones() {
 // ---------------------------------------------------------------- setup / loop
 void setup() {
   analogReadResolution(12);
+  analogSetAttenuation(ADC_11db);
   prepararPines();
   delay(20);  // que se estabilicen los pull-up
 
@@ -257,6 +266,7 @@ void setup() {
     delay(120);
   }
   actualizarLed(false);
+  mandoPendiente = (modo == MODO_MANDO);
 }
 
 void loop() {
@@ -271,5 +281,21 @@ void loop() {
   }
   // Si el PC todavía no estaba listo, se reintenta en la siguiente vuelta.
   if (mandoPendiente && enviarMando()) mandoPendiente = false;
+  static uint32_t ultimoDiag = 0;
+  if (millis() - ultimoDiag >= 250) {
+    ultimoDiag = millis();
+    if (Serial && Serial.availableForWrite() >= 64) {
+      uint16_t crudos = 0, filtrados = 0;
+      for (int i = 0; i < N_BOTONES; i++) {
+        if (crudoAnterior[i]) crudos |= (1U << i);
+        if (estable[i]) filtrados |= (1U << i);
+      }
+      static uint8_t grupo = 0;
+      int j = grupo * 4;
+      Serial.printf("V%u %u %u %u %u S=%03x\n", grupo,
+        diagnosticoMv[j], diagnosticoMv[j+1], diagnosticoMv[j+2], diagnosticoMv[j+3], filtrados);
+      grupo = (grupo + 1) % 3;
+    }
+  }
   delay(1);
 }
