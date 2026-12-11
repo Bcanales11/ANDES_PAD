@@ -1,6 +1,6 @@
-# Firmware actualizado — 11 de diciembre de 2026
+# Programa del control
 
-El firmware principal es `andes_pad/andes_pad.ino`, idéntico a la fuente cargada en el control el 11 de diciembre. `andes_pad_demo_final/` conserva fuente, binarios y SHA256; `respaldo_demo_2026-12-10/` conserva la demo anterior. La fuente que había en GitHub se conserva en `versiones_anteriores/2026-12-11_pre_adc/`.
+Abrir [andes_pad.ino](andes_pad/andes_pad.ino), el programa vigente cargado en el control. Los [binarios de esta versión](../Documentacion/Archivo/Programa/andes_pad_demo_final/) y los [respaldos anteriores](../Documentacion/Archivo/Programa/) están separados en el archivo del proyecto.
 
 ## Controles en modo mando
 
@@ -38,12 +38,12 @@ Arduino IDE 2, paquete **esp32 de Espressif 3.3.12**, placa **ESP32S3 Dev Module
 Con Arduino CLI, desde la raíz del repositorio:
 
 ```sh
-arduino-cli compile --fqbn esp32:esp32:esp32s3:USBMode=default,CDCOnBoot=cdc,UploadMode=cdc,FlashSize=4M,FlashMode=dio firmware/andes_pad
+arduino-cli compile --fqbn esp32:esp32:esp32s3:USBMode=default,CDCOnBoot=cdc,UploadMode=cdc,FlashSize=4M,FlashMode=dio "Programa del control/andes_pad"
 ```
 
 Si aparece “No serial data received”: mantener BOOT, pulsar y soltar RST, esperar un segundo y soltar BOOT. Elegir el nuevo puerto y cargar. Pulsar solo RST **después de finalizar la carga**. Cerrar el monitor serie antes de cargar.
 
-Compilación realizada: 386646 bytes de programa y 55296 bytes de RAM estática. Escritura del 11-12: hashes comprobados por esptool, salida 0. Los binarios y su fuente exacta están en `andes_pad_demo_final/`; los archivos flash_args/build.options contienen rutas del equipo de compilación y no se deben ejecutar sin adaptarlas. Para restaurar, preferir recompilar la fuente elegida con estos ajustes.
+Compilación realizada: 386646 bytes de programa y 55296 bytes de RAM estática. Escritura del 11-12: hashes comprobados por esptool, salida 0. Los binarios y su fuente exacta están en [archivo de la versión final](../Documentacion/Archivo/Programa/andes_pad_demo_final/); los archivos flash_args/build.options contienen rutas del equipo de compilación y no se deben ejecutar sin adaptarlas. Para restaurar, preferir recompilar la fuente elegida con estos ajustes.
 
 ## Modos y prueba
 
@@ -51,4 +51,4 @@ START al conectar selecciona mando (verde); SELECT selecciona teclado (azul). El
 
 Probar en Chrome con https://hardwaretester.com/gamepad y después en el juego. El dispositivo puede aparecer como ESP32S3_DEV, aunque el código solicita ANDES PAD. El registro serie a 115200 muestra voltajes y reportes HID; las conversiones ADC no sustituyen al multímetro. Safari no reconoció este control durante estas pruebas. Si el juego queda negro, probar cargarlo antes de conectar el control.
 
-Los programas `prueba_botones/` y `prueba_filtro/` son diagnósticos anteriores; el filtro vigente es el del firmware principal. Esta actualización no cambia KiCad ni los archivos de fabricación.
+Los programas `prueba_botones/` y `prueba_filtro/` del archivo de programas son diagnósticos anteriores; el filtro vigente es el del firmware principal. Esta actualización no cambia KiCad ni los archivos de fabricación.

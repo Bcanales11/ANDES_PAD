@@ -1,7 +1,7 @@
 # Bring-up de la placa
 
 Puesta en marcha paso a paso. Si un paso fallaba, no se avanzaba al siguiente. Los cambios que salieron de aquí están
-en [`CAMBIOS.md`](../../CAMBIOS.md).
+en [`Documentacion/Cambios del prototipo.md`](Cambios%20del%20prototipo.md).
 
 ## 1. Sin energía (multímetro en continuidad)
 
@@ -51,6 +51,6 @@ SELECT suelto
 
 ## Fotos
 
-![Medición con multímetro](foto_medicion_multimetro.jpg)
+![Medición con multímetro](../Fotos/Montaje/Medicion%20con%20multimetro.jpg)
 
 Falta: foto macro de las soldaduras.
