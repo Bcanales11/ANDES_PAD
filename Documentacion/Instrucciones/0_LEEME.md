@@ -21,4 +21,4 @@ Dónde está el resto del proyecto (carpeta raíz):
 | `BOM.csv` | Lista de materiales con número de parte y proveedor |
 | `ANDES_PAD/verificacion/impresion_1a1.pdf` | Prueba de impresión 1:1 con las medidas de cada componente |
 | `ANDES_PAD/verificacion/plantilla_tamano_real.pdf` | Plantilla para probar la ergonomía con las manos |
-| `README.md`, `ESPECIFICACION.md`, `Documentacion/Decisiones de diseno.md` | Documentación del diseño y de cada decisión |
+| `README.md`, `ESPECIFICACION.md`, `Documentacion/Decisiones de diseño.md` | Documentación del diseño y de cada decisión |

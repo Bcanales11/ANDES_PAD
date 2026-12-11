@@ -47,5 +47,5 @@ Guardar una captura del visor en `ANDES_PAD/verificacion/`.
 ## Verificación ya hecha (kicad-cli 10.0.6)
 
 ERC 0 errores / 0 avisos; DRC 0 errores, 0 sin conectar, paridad esquemático-PCB 0; 8 avisos
-`lib_footprint_mismatch` esperados (pads agrandados a propósito para soldar a mano, `Documentacion/Decisiones de diseno.md` 49). El zip se
+`lib_footprint_mismatch` esperados (pads agrandados a propósito para soldar a mano, `Documentacion/Decisiones de diseño.md` 49). El zip se
 revisó con otro programa (`scripts/revisar_gerbers.py`): 7 capas, 130 x 64 mm, 58 taladros metalizados y 16 sin cobre.

@@ -1,4 +1,4 @@
-# Documentacion/Decisiones de diseno.md — Supuestos y decisiones del agente
+# Decisiones de diseño
 
 Formato: fecha · qué se decidió · por qué · qué pasa si está mal.
 

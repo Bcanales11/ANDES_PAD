@@ -3,7 +3,7 @@
 Copia el prompt de la fase en la que estás, reemplaza lo que va entre `[corchetes]` y pégalo en el agente.
 **No pases a la siguiente fase hasta haber revisado la anterior tú mismo.** Entre fases, si el agente ya acumuló mucha
 conversación, es buena práctica empezar una sesión nueva: los archivos del proyecto (`AGENTS.md`, `ESPECIFICACION.md`,
-`Documentacion/Decisiones de diseno.md`) contienen todo el contexto necesario.
+`Documentacion/Decisiones de diseño.md`) contienen todo el contexto necesario.
 
 ---
 
@@ -38,7 +38,7 @@ La especificación ya está completa y aprobada. Crea el proyecto KiCad en la ca
 2. Esquemático completo según las secciones 2 a 5 de ESPECIFICACION.md: símbolos copiados de las librerías oficiales, etiquetas de red con nombre, GND y alimentación globales, pines sin uso marcados como no conectados, huella asignada a cada símbolo (campo Footprint).
 3. Ejecuta python scripts/verificar.py [NOMBRE_PROYECTO] hasta que el ERC tenga 0 errores. Explica cada aviso que quede.
 4. Genera BOM.csv (Referencia, Cantidad, Valor, Descripción, Huella KiCad, THT/SMD, Cara, Notas) y netlist.csv (Red, Componente, Pin, Función).
-5. Crea Documentacion/Decisiones de diseno.md con todo lo que hayas decidido que no estaba en la especificación.
+5. Crea Documentacion/Decisiones de diseño.md con todo lo que hayas decidido que no estaba en la especificación.
 
 Entrega el resumen de la sección 5 de AGENTS.md. Yo abriré el esquemático en KiCad para revisarlo antes de la Fase 2.
 ```
@@ -74,7 +74,7 @@ Revisé el PCB en KiCad y medí los componentes reales. Corrige SOLO lo siguient
 2. [ej.: el conector USB queda a 1 mm del borde, necesita 2 mm libres para la carcasa]
 3. [ej.: la referencia SW3 queda debajo del pulsador, muévela a la serigrafía visible]
 
-Cuando termine con 0 errores, confirma qué cambió (archivos y coordenadas) y actualiza Documentacion/Decisiones de diseno.md.
+Cuando termine con 0 errores, confirma qué cambió (archivos y coordenadas) y actualiza Documentacion/Decisiones de diseño.md.
 ```
 
 Repite la Fase 3 las veces que haga falta. **No sigas a la Fase 4 hasta que tú, no el agente, hayas dado el visto bueno.**

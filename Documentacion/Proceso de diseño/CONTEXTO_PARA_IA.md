@@ -1,12 +1,12 @@
 # ANDES PAD — Contexto del proyecto para un asistente de IA
 
 > **Para el asistente (ChatGPT, Claude u otro):** este archivo resume todo el proyecto al 13 de noviembre de 2026.
-> Léelo completo antes de responder. Las fuentes de verdad son `ESPECIFICACION.md` (qué se pidió), `Documentacion/Decisiones de diseno.md`
+> Léelo completo antes de responder. Las fuentes de verdad son `ESPECIFICACION.md` (qué se pidió), `Documentacion/Decisiones de diseño.md`
 > (por qué se hizo cada cosa, numeradas del 1 al 71) y `README.md`. Si algo de este resumen contradice esos archivos,
 > mandan esos archivos. No inventes medidas: si un dato no está, pregunta.
 >
 > **Para el compañero:** sube este archivo (y si puedes, el zip completo) al chat de tu IA y pregúntale lo que
-> necesites. Si tu IA no abre zips, sube por lo menos este archivo, `README.md`, `Documentacion/Decisiones de diseno.md` y `BOM.csv`.
+> necesites. Si tu IA no abre zips, sube por lo menos este archivo, `README.md`, `Documentacion/Decisiones de diseño.md` y `BOM.csv`.
 
 ## 1. Qué es
 
@@ -107,7 +107,7 @@ Cada botón une su GPIO con GND: `pinMode(pin, INPUT_PULLUP)`, apretado = `LOW`.
 | `ANDES_PAD/ANDES_PAD.kicad_pro` | Proyecto KiCad 10 (esquemático + placa). KiCad 9 no lo abre |
 | `fabricacion/ANDES_PAD_gerbers.zip`, `fabricacion/ANDES_PAD_ibom.html` | Gerbers enviados a JLCPCB; guía interactiva de soldadura |
 | `instrucciones/` | Producción, montaje y pruebas, firmware, sketch de prueba y PDF |
-| `ESPECIFICACION.md`, `Documentacion/Decisiones de diseno.md`, `README.md` | Especificación v1.4, las 71 decisiones, documentación general |
+| `ESPECIFICACION.md`, `Documentacion/Decisiones de diseño.md`, `README.md` | Especificación v1.4, las 71 decisiones, documentación general |
 | `BOM.csv`, `netlist.csv` | Lista de materiales y conexiones |
 | `scripts/` | Generadores (esquemático, PCB con el API `pcbnew`, router, BOM, impresión 1:1, plantillas, revisión de Gerbers) |
 | `ANDES_PAD/verificacion/` | Salida de `verificar.py`, imágenes 3D, `impresion_1a1.pdf` (A4) e `impresion_1a1_carta.pdf`, plantilla de ergonomía |
