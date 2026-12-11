@@ -12,6 +12,10 @@ Camilo Bresciani · Benjamín Canales · Joaquín Del Río · Paolo Sarri
 
 Se actualizó el firmware con lectura ADC independiente en los doce botones, histéresis y mapeo corregido: X/Círculo, Cuadrado/Triángulo, Select/Start; L1=LB (skills) y R1=RT (sprint). [Controles, carga y límites de las pruebas](firmware/README.md). Se conservaron la fuente anterior y el respaldo de la demo del 10 de diciembre. Las secciones históricas de bring-up de abajo describen pruebas anteriores al filtro actual.
 
+## Presentación completa
+
+[Descargar el PDF final de 31 diapositivas](docs/presentacion/ANDES_PAD_presentacion_final.pdf). [Enlaces para probar el control](docs/presentacion/README.md#enlaces-de-la-demostración).
+
 ## Contenido del repositorio
 
 | Carpeta | Qué hay |
