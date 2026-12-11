@@ -22,11 +22,11 @@ Camilo Bresciani · Benjamín Canales · Joaquín Del Río · Paolo Sarri
 
 ## Perfil de usuario
 
-**Estudiantes universitarios que juegan en su notebook en ratos libres y no tienen un control propio.** Juegan
+**Personas que juegan en su notebook en ratos libres y no tienen un control propio.** Juegan
 plataformas, retro y emuladores, en ratos cortos entre clases o en la casa. Hoy usan el teclado del notebook.
 Necesitan enchufar y jugar, sin instalar nada ni cargar pilas.
 
-Evidencia: entrevistas en [`experiencia/`](experiencia/) (mínimo 3, a personas que no son del grupo).
+Evidencia: prueba con 3 personas fuera del grupo, en [`experiencia/`](experiencia/).
 
 ## Requisitos
 
@@ -114,5 +114,6 @@ Arduino IDE 2, paquete **esp32 de Espressif 3.3.x**, placa **ESP32S3 Dev Module*
 - [ ] Prueba del mando en un tester de controles
 - [x] Prueba con usuarios jugando Blocky League (fotos en `experiencia/fotos/`)
 - [x] Cambios aplicados en el firmware: botones de abajo/derecha y arriba/izquierda intercambiados, Select y Start corregidos
+- [x] Cambio aplicado en la carcasa: tapa amoldada donde los botones de la derecha topaban
 - [ ] Cruceta áspera: pendiente (lijar o reimprimir)
 - [ ] Entrevistas para el perfil
