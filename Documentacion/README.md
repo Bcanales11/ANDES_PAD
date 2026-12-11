@@ -8,7 +8,7 @@
 - [Cambios del prototipo](Cambios%20del%20prototipo.md)
 - [Decisiones de diseño](Decisiones%20de%20diseno.md)
 - [Hoja de prueba con participantes, PDF](Hoja%20de%20prueba%20con%20participantes.pdf)
-- [Proceso de diseño con IA](Proceso%20de%20diseno/)
+- [Proceso de diseño con IA](Proceso%20de%20dise%C3%B1o/)
 
 ## Archivo
 
